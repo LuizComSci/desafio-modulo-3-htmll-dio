@@ -3,7 +3,11 @@ body, html {
     padding: 0;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
+<<<<<<< HEAD
 ul { list-style: none; padding-left: 5px; }
+=======
+/*ul { list-style: none; padding-left: 5px; }*/
+>>>>>>> 67ebb4adc87bda2302530eef91b5f760a01d3fff
 a { color:blue; text-decoration: none;}
 .bar {
     background-color: #f9f9fb;
